@@ -1,0 +1,9 @@
+*.pdf
+*.epub
+*.mobi
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+*.db
+*.sqlite
+data/tmp/
