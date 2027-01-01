@@ -13,7 +13,7 @@ Khóa học đi theo từng chương của cuốn **Designing Data-Intensive App
 | Bài | Chủ đề | Chương sách | Bài viết | Notebook | Colab |
 |---|---|---|---|---|---|
 | 1 | Hệ thống dữ liệu tốt là gì? Tin cậy, mở rộng, bảo trì | tr. 3–25 | [Bài viết](https://nitro-ailab.web.app/course-lesson?id=ds-01-reliable-scalable-maintainable) | [`bai-01-tin-cay-mo-rong-bao-tri.ipynb`](notebooks/bai-01-tin-cay-mo-rong-bao-tri.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Helianthusss/dataengineer/blob/master/notebooks/bai-01-tin-cay-mo-rong-bao-tri.ipynb) |
-| 2 | Mô hình dữ liệu và ngôn ngữ truy vấn | tr. 27–67 | đang viết | | |
+| 2 | Mô hình dữ liệu và ngôn ngữ truy vấn | tr. 27–67 | [Bài viết](https://nitro-ailab.web.app/course-lesson?id=ds-02-data-models) | [`bai-02-mo-hinh-du-lieu.ipynb`](notebooks/bai-02-mo-hinh-du-lieu.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Helianthusss/dataengineer/blob/master/notebooks/bai-02-mo-hinh-du-lieu.ipynb) |
 | 3 | Lưu trữ và truy xuất: log, LSM-tree, B-tree và kho cột | tr. 69–109 | đang viết | | |
 | 4 | Mã hóa dữ liệu và tiến hóa lược đồ | tr. 111–143 | đang viết | | |
 | 5 | Nhân bản dữ liệu | tr. 151–197 | đang viết | | |
@@ -74,7 +74,7 @@ Code trong notebook: **MIT** (xem `LICENSE`). Phần chữ và hình do lab vi�
 | # | Topic | Book chapter | Article | Notebook | Colab |
 |---|---|---|---|---|---|
 | 1 | What makes a data system good? Reliability, scalability, maintainability | pp. 3–25 | [Article](https://nitro-ailab.web.app/course-lesson?id=ds-01-reliable-scalable-maintainable) | [`bai-01-tin-cay-mo-rong-bao-tri.ipynb`](notebooks/bai-01-tin-cay-mo-rong-bao-tri.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Helianthusss/dataengineer/blob/master/notebooks/bai-01-tin-cay-mo-rong-bao-tri.ipynb) |
-| 2 | Data models and query languages | pp. 27–67 | in progress | | |
+| 2 | Data models and query languages | pp. 27–67 | [Article](https://nitro-ailab.web.app/course-lesson?id=ds-02-data-models) | [`bai-02-mo-hinh-du-lieu.ipynb`](notebooks/bai-02-mo-hinh-du-lieu.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Helianthusss/dataengineer/blob/master/notebooks/bai-02-mo-hinh-du-lieu.ipynb) |
 | 3 | Storage and retrieval: logs, LSM-trees, B-trees and column stores | pp. 69–109 | in progress | | |
 | 4 | Encoding and schema evolution | pp. 111–143 | in progress | | |
 | 5 | Replication | pp. 151–197 | in progress | | |
